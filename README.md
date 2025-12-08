@@ -1,4 +1,4 @@
-## Seja bem vindo!👋
+## Seja bem-vindo!👋
 
 <!--
 **Prado-joao/Prado-joao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
