@@ -4,7 +4,7 @@
 
 Atuo no desenvolvimento de aplicações web, com foco em **interfaces modernas, componentes reutilizáveis, integração com APIs e boas práticas de desenvolvimento**.
 
-Atualmente, venho aprofundando meus conhecimentos principalmente no ecossistema **Vue.js, Nuxt.js, TypeScript e Node.js**, enquanto evoluo minha experiência com desenvolvimento Full Stack.
+Atualmente, venho aprofundando meus conhecimentos no ecossistema **Vue.js, Nuxt.js, TypeScript e Node.js**, buscando evoluir continuamente minha experiência em desenvolvimento de software.
 
 ---
 
@@ -13,7 +13,7 @@ Atualmente, venho aprofundando meus conhecimentos principalmente no ecossistema 
 **Frontend**
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
-![Nuxt](https://img.shields.io/badge/Nuxt-002E3B?style=flat-square&logo=nuxt&logoColor=00DC82)
+![Nuxt](https://img.shields.io/badge/Nuxt-002E3B?style=flat-square&logo=nuxtdotjs&logoColor=00DC82)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
@@ -38,13 +38,17 @@ Atualmente, venho aprofundando meus conhecimentos principalmente no ecossistema 
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=Prado-joao&show_icons=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="150em" src="https://streak-stats.demolab.com?user=Prado-joao&theme=github-dark-blue&hide_border=true&background=0d1117" />
   <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prado-joao&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
 </p>
+
+### 📈 Atividade
+
+![Gráfico de Contribuições](https://ghchart.rshah.org/39d353/Prado-joao)
 
 ---
 
 ### 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/joao-prado-dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-prado-dev/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:joaosouzaprado@gmail.com)
