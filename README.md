@@ -42,14 +42,6 @@ Atualmente, estou aprofundando meus conhecimentos no ecossistema **Vue.js, Nuxt.
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Prado-joao&theme=github_dark" />
 </p>
 
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=Prado-joao&theme=darkhub&no-frame=true&no-bg=true&row=1&column=5&rank=-UNKNOWN,-SECRET" />
-</p>
-
-<p align="left">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark" />
-</p>
-
 
 ---
 
