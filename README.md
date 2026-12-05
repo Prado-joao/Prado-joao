@@ -39,6 +39,7 @@ Atualmente, estou aprofundando meus conhecimentos no ecossistema **Vue.js, Nuxt.
 ### Estatísticas
 
 <p align="left">
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=Prado-joao&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" />
   <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prado-joao&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" />
 </p>
 
